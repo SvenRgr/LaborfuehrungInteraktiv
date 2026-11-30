@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3265dc80b7f3f414a4eb060c0a2fa5a2035ef26a64ac0af85523ed61cc2ca267",
+  "claims": [
+    {
+      "id": "claim_d91ed2a03b8b400e8fcc4d5a4566f93f",
+      "statement": "Der Auftrag verlangt einen exemplarischen Prototyp, dessen Architektur Laborstationen identifiziert und mobile Endgeräte mit multimedialen Inhalten versorgt.",
+      "evidence": [
+        {
+          "resource": "repo://Aufgabe.md#L42-L50",
+          "version": "repo-lines-v1:sha256:86c996ff39464022dbe77f21b5ca5f1a00fb6828ccb0d79793892fd0cd91e06b:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzE4MTYzYTZmZmRmNTYxYzBjMGY2OGNjOGJlOWRhMjcyYWQyY2M1M2Y2ZTkwYWEwZjY0NmQyMzRmZDI4MmNmOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU2MWQwYzBjM2RlNzEzOTg1ZjcwZTgyNmQyNjAwYzBjZTM1YjVjMmZlYmIzM2FlNjliYmI0MjAxMWU4MTQ1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTA2YzJjYWEzMzI1NmNlZmI0MTQ5ZDZkZWY3YzcwZTVlNWQ1ZjA1NjI2MjQ1NzYwMzNjNmQ4NDdhN2MwMmQ4ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDM0MjA3MzA2YjE3YjcyMjg1YTYwMmJkYWQ1NzcxYWUwY2E2ZmM4NGRkNmU1MGZmYTFhMjhjZGEwZTBkYzQzMiJ9"
+        },
+        {
+          "resource": "repo://Aufgabe.md#L57-L62",
+          "version": "repo-lines-v1:sha256:726e856e2879e712e451b94c82fd5a4e7f33c2a7257831a6ec304c72a91af6fc:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzNmYWQwZmRhNTRjYThiNDM1ZjhlZGVlMjJlNWM2MTFlNDJkMjA0Mjc5NWJmNzY0ZjE5ZDZjY2E2ZWQ1NGJmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzBlZTQ1YjA2ZjVjZjM3NmU3OGExYTkwNTJkMDhmMWY0MmM1YjUzY2M4MDBmMWYwMTNlODJiNzU3NjdkZGQ1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDA1NjUxNWU5N2M3NTdjNjJmMjgxNDc0Zjg5NGU0OTIwZjU2NDBmNWFiZWEwODQxYTIyNThmZjVkOGMwYzllMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_33d544b2bf2e46c5aa4e88add73b6361",
+      "statement": "Die Auswahl geeigneter Technologien gehört zum Arbeitsauftrag, während die Untersuchung von Augmented Reality optional ist.",
+      "evidence": [
+        {
+          "resource": "repo://Aufgabe.md#L28-L31",
+          "version": "repo-lines-v1:sha256:7f559a0499cbc9901fab38ec4083193024ea3f3439ba8297290294ccbb6d85bb:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjA2NWJkNWEzYmZmMmJiYmNiYjZlZjZhOTZiNjM3NDRlZTRjZDk1M2FiNDE5NGEzMmM1OGQxM2RmY2I5MzkxMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzZhMjZiNmYzMWM3YWNlMTViNmVhMjU0MDdlNjkxMDkyNDlkZThkNGFjMjAxOTUzMTg0ZjAwNjk3ZGMzZWQ2MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTYyZDNiMjMxNWVmNTIzYTFhOTI2NjdkZTQ0YTEwZGYyNjAzYjdlMjMzNzY5YzMzNjc5ZTRkMzZlZmFmNjRjZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTE4Nzc5MWY2Y2E5Yzk1ZGI0MzM4ZmE0YWJjYWFkMDQyZTg1OWE0ODZmNTkxYzllOTk1M2QwODcyYjAyMDQzNyJ9"
+        },
+        {
+          "resource": "repo://Aufgabe.md#L47-L50",
+          "version": "repo-lines-v1:sha256:da858c007b9f76b8ed33bf879abc1a03a1d326ce0a48734e97bd1595813a7f53:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTRmZTEyNzJjODRlZmNjNzdiYmFlNTQ2ZTJhMDVkMTMzNzg1NGQxNTQ1N2QyYWUwZDYyYzU5YzViMTY2YzAxOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU2MWQwYzBjM2RlNzEzOTg1ZjcwZTgyNmQyNjAwYzBjZTM1YjVjMmZlYmIzM2FlNjliYmI0MjAxMWU4MTQ1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTEzMDhkZGM2ODk4YTRlMjc1NDA3Y2U2ZDM4YjlmYTVlMGQ5MWVlYTU3ODQzMjE5YTQxYjMzNGFiNDdlMWQ3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDM0MjA3MzA2YjE3YjcyMjg1YTYwMmJkYWQ1NzcxYWUwY2E2ZmM4NGRkNmU1MGZmYTFhMjhjZGEwZTBkYzQzMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fe869527c8ea4b6186d4721c3d9adf5a",
+      "statement": "Für die Erhebung nennt die Aufgabenstellung Studierende im Laborbetrieb, Studieninteressierte, Besuchergruppen, Unternehmensvertretungen, internationale Gäste und Forschende.",
+      "evidence": [
+        {
+          "resource": "repo://Aufgabe.md#L33-L40",
+          "version": "repo-lines-v1:sha256:f2bcf6e5b2389f2a11497fc39bc18a7426991f857ebc07fff37e78d61a6e66c2:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGM1MjA2YWMzNjRlNTNmMDA3NjQyZmI0YmI3MmZjNjAzN2ZhNzU0NjBhZTAwNDJlOTEyOThlNmI5MTI0OTIyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODU1OGFkYTdlMjEyYmIxODE5NDhhZGVkYzI3MDRjN2RlYjkxNjQxNmMzNGQxMGEzZTNiMTdlMmU1M2QxY2E4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzIyMDVjZjFhNDJhZTJjZDg3MjI3MGM3YjVlMmI2MDE5MmY1OGIxZTRlZWU4ZDlhMWNjZWJkNzllZjNiOTRhYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWM2NzA1NWViMTBiMmVkYjk0NjdmOGM3YTBmYjJmOWFkODdmOTIwY2FhOWZkYzI3YTNiYzdkYTUyM2QxZTU0NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_afcfa3dbe8f446eeb2b51753e8160aea",
+      "statement": "Im Gespräch zum Robotik- und IoT-Labor treffen heterogene Geräteschnittstellen auf den Bedarf an Browserzugang und eigenständiger Inhaltspflege durch Dozierende.",
+      "evidence": [
+        {
+          "resource": "repo://Gespraeche/Labor_Reichardt.md#L5-L10",
+          "version": "repo-lines-v1:sha256:d87852fa82125e7d7923718ca31e047ce7b37e307a4133853cfe232fadc6ff69:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDBkNTAzMjhlMjU0ZTg5MGZhYWU3YmYyNzljZjkyZjg3ZTM1ZjBjYWY4MTE5MTQ5NjZhNjJhNDVkODQwMDFiNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGYyY2Q3ZWJhNDU3ZmQ4OGYxMjA1Mjk1OTUwYmMyMDg3NGU0ZjY1ZTAxNzg1Y2U2NWJiZjkwY2Q1MmUxZDYwNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmE4MzkxYTY4MTk1MzcxODIxZmM5NzE3YzdiY2QzMTA0MDQ3MjQ5ODM3NDFjMzBlYzRjOWY0ODZmZWJmZjZmNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDcwYjcwMDliNTk5ZTZkZDE2OTg1OWFkOWY0MmRiY2QzYjAwYTdkYzQ3ODcxNTc0YjVkNDk1MjJmNzljZDc3YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5b02c44189a4482580c7d9a1a3f8c6fe",
+      "statement": "Im IT-Sicherheitslabor sind viele Abläufe virtuell, Plakate verweisen per QR-Code auf Webseiten, und sensible Exponate setzen persönliche Aufsicht voraus.",
+      "evidence": [
+        {
+          "resource": "repo://Gespraeche/IT-Sicherheits_Labor_Koetter.md#L5-L17",
+          "version": "repo-lines-v1:sha256:a9f808d446b8e3d9f51888e2d9e448f21cd9afa239fdd6b63755010fae9c6ec4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkzOTM4Yjc5NGMxOThlM2YwZGFjNjRjZTNjNmFhNWE0NTI2MGFhYmZmOGVjZTQwMDUxZDVlMzdkOTczMmUyN2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk3NzA2ODUyYzRhOWJjOTZkYjZlMjk3ZDM0ZTRjNDVmMTU0NGIyM2I5MmZjMWU1OWUwZmFmMDJiYWQwOWQ2YjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4YTJlMGE3YmI0MjZiZmUwZTE0YTdjZTdlZjFjZmJmZWNmZmZkZGExMzdkNzM1ZDdmYTllNjliZTgwMzQ3MDgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJjMjk4MGFiMTQwODFkOTU2YjQ5M2VmN2JkZmU5NmVlMDc3MmY0ZTMyZTZhMjY0NTc2ZTVlYjdlMWFkZWMzN2UifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_05e3703593c5423f81f49abc0b818473",
+      "statement": "Die geplante Evaluation adressiert Benutzerfreundlichkeit, technische Umsetzbarkeit, Wartbarkeit und Akzeptanz bei potenziellen Nutzergruppen.",
+      "evidence": [
+        {
+          "resource": "repo://Aufgabe.md#L47-L54",
+          "version": "repo-lines-v1:sha256:60871b8a7219efd03015f3e9ed71326d0f5aae5174c91c9cfa6cdd1aa793e32b:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTRmZTEyNzJjODRlZmNjNzdiYmFlNTQ2ZTJhMDVkMTMzNzg1NGQxNTQ1N2QyYWUwZDYyYzU5YzViMTY2YzAxOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTEzMDhkZGM2ODk4YTRlMjc1NDA3Y2U2ZDM4YjlmYTVlMGQ5MWVlYTU3ODQzMjE5YTQxYjMzNGFiNDdlMWQ3NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjUxYWJmMTJlM2Y5MTgxYWM1ZmRhNTU3MDgzMzhiYjM4MWM4YjdkNTJiNmVlOTcwYmYzMjI0YTlkMWU4NTY5MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_163a9f790fd547f6a60624e628c91bab",
+      "statement": "Requirements, Userstorys und Plan beschreiben ihren Zweck, enthalten aber noch keine konkreten Abnahmekriterien oder Testabläufe.",
+      "evidence": [
+        {
+          "resource": "repo://doku/plan.md#L1-L2",
+          "version": "repo-lines-v1:sha256:6f6030b633ff65b6173c122eba94679f2abe4976d04da2350de481cf98b128e1:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI4NTE4ZTJlZjlmYzFjODhhOTc1MDI5NGJmOWYyMjg0ZjVmYmYxZTViNDlmNDI3ZmU5OTkxOWU1YzkzYjFlZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmYwYWVmNGIzMGMyNTRmYjQ3MDY1MzdkZjY1ODU5YzVkODZkMDE1NjJhMWIyMDNkNGYzMzcwY2UyNGYxMzg4ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://doku/requirements.md#L1-L2",
+          "version": "repo-lines-v1:sha256:9b531da33053cbdeadda47db1294e91c8b355b2db619078e3520caf4127cb0b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGFlOGQ3NjMxMDJmMzQ1MzE3MDNlNTJjZGRlMWJhZTM3ZGRiMWFkZTNkNzk5NGRhNDllMWY4OTVjODNlYjA1OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWJjY2IxNTFlY2RhNzNmYWIxNmIzZDNkZWJhOTI1NDQwYjUwMTQzMjg1ODc5MTcxZTVjNWJiMWVmYTM1MmI1ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://doku/userstorys.md#L1-L2",
+          "version": "repo-lines-v1:sha256:5b749788f9d67a7e145304ec8374b06f1f7d729c27322f0e2e7252e24791c4be:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGVhZGU2ZDgyYjEzZmFlYjRjYmIzYTgwY2YzMjUxYTFkYWUxNDlmNDFlN2M3ZmY2ODllZTM3NDE5MTQ5YzNmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2RjNjc0ZjkwZWUxOGExMzRjNTc3YmQwMWE4MTY5NGY3YjEwMWI4MDJkZGM1OTMyMzlhMTQ0OGFmZjIzZjc0OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-11-30T09:32:36.710Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:bdbdec542ac2e8141401050fcc1c385d9a4737391cf248e3a39365ed57bd59ad",
+  "claims": [
+    {
+      "id": "claim_c7e3643b02d849dcb7b7fb9dd4efd80a",
+      "statement": "Die Studienarbeit entwickelt ein digitales Assistenzsystem, das Laborstationen identifiziert und multimediale Inhalte auf mobilen Geräten bereitstellt.",
+      "evidence": [
+        {
+          "resource": "repo://Aufgabe.md#L42-L50",
+          "version": "repo-lines-v1:sha256:86c996ff39464022dbe77f21b5ca5f1a00fb6828ccb0d79793892fd0cd91e06b:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzE4MTYzYTZmZmRmNTYxYzBjMGY2OGNjOGJlOWRhMjcyYWQyY2M1M2Y2ZTkwYWEwZjY0NmQyMzRmZDI4MmNmOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGU2MWQwYzBjM2RlNzEzOTg1ZjcwZTgyNmQyNjAwYzBjZTM1YjVjMmZlYmIzM2FlNjliYmI0MjAxMWU4MTQ1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTA2YzJjYWEzMzI1NmNlZmI0MTQ5ZDZkZWY3YzcwZTVlNWQ1ZjA1NjI2MjQ1NzYwMzNjNmQ4NDdhN2MwMmQ4ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDM0MjA3MzA2YjE3YjcyMjg1YTYwMmJkYWQ1NzcxYWUwY2E2ZmM4NGRkNmU1MGZmYTFhMjhjZGEwZTBkYzQzMiJ9"
+        },
+        {
+          "resource": "repo://Aufgabe.md#L57-L62",
+          "version": "repo-lines-v1:sha256:726e856e2879e712e451b94c82fd5a4e7f33c2a7257831a6ec304c72a91af6fc:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzNmYWQwZmRhNTRjYThiNDM1ZjhlZGVlMjJlNWM2MTFlNDJkMjA0Mjc5NWJmNzY0ZjE5ZDZjY2E2ZWQ1NGJmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzBlZTQ1YjA2ZjVjZjM3NmU3OGExYTkwNTJkMDhmMWY0MmM1YjUzY2M4MDBmMWYwMTNlODJiNzU3NjdkZGQ1OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDA1NjUxNWU5N2M3NTdjNjJmMjgxNDc0Zjg5NGU0OTIwZjU2NDBmNWFiZWEwODQxYTIyNThmZjVkOGMwYzllMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_628b86164214404a9f77a0a159805fc3",
+      "statement": "Das Projektkonzept führt über einen QR-Code direkt zur browserbasierten Stationsseite und sieht neben Medien auch geführte Praxisaufgaben vor.",
+      "evidence": [
+        {
+          "resource": "repo://Kickoff.md#L15-L28",
+          "version": "repo-lines-v1:sha256:312751e246bf4de201a89c8e853d9e5b90a2516e10755dd9b963ee7f1e6521da:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiODgzZDFjMDRjM2MzZGExOTQzMWQxZTdjNjgwNzkwMzllYjdmMTgzOTY2YWU4MDFkZTcyYWEwYjc5YzQ2MjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImJlN2Y0MDAzOWUxYzFmYjQ1YTUwNzYzM2Y1ZmMyZTU5OGRjNTVjOWQ0ZjY3NWVkMzEwY2NlYzFmZTZiNmI5OTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZmYjY4MDBlMzE3NzYzODUzMzc1MjQyODU5MzZmMzM5MzhhNTBjZjllODM3YzU4Njk1NGI1ZDI2NjA3ZWMxNmMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlY2UxMWMxODBiNGVkMjQ1N2U0YzNmZTU1OWI0ZWEyYTZlZDU4MDk0ODlkYWE2MTc3ZGE5ZDQ4NThmNWI5M2IifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d8b65ab17f964838b3bb68da75e02c04",
+      "statement": "Die Projektquellen beschreiben die Webanwendung als Entwurf und richten OpenSpec mit dem Schema spec-driven ein.",
+      "evidence": [
+        {
+          "resource": "repo://Aufgabe.md#L42-L51",
+          "version": "repo-lines-v1:sha256:bb9029a132b4527bf0c64ceac1fdf47eda4f08d34d5b10411bc7b4c2815108f3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImMxODE2M2E2ZmZkZjU2MWMwYzBmNjhjYzhiZTlkYTI3MmFkMmNjNTNmNmU5MGFhMGY2NDZkMjM0ZmQyODJjZjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjEwNmMyY2FhMzMyNTZjZWZiNDE0OWQ2ZGVmN2M3MGU1ZTVkNWYwNTYyNjI0NTc2MDMzYzZkODQ3YTdjMDJkOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyNjZmNjBkZWZiMTRjYzFlMGQ1OWI2OTU5MGFhYjJlZjc3MmExZDZlMjc1MGZiMDE3NzllMDQyZTMyOWQ2ZWQifQ"
+        },
+        {
+          "resource": "repo://Kickoff.md#L3-L7",
+          "version": "repo-lines-v1:sha256:185e5ac0921c397fcd2169b09d3a42f53ae3a5a5a8adadca09beb1f9823106c1:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTgwN2QwYzVhOGQwYjViNGJiMTA1NjMxNDIzYWY2YzY2NWE1Nzk2YmVmMzIzZDRkOGZjY2QzMGYxNmVmOTlmOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGFmYTczMjI4OGYwZWMxMmMzZTc5NTcwZWM5NGI3NzU1OGRmYjVkMTAxMmJjZjIzN2EwM2RiMDk3ZmMwZWEyMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODIzODI5MTljNTIwNzUyNzljMjcwMDVkOWFlNjI2YWU5M2QzYzY2YTY0NzU2MWZkNDJhNTM0ZjBkODM2NjZlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNlMGRlZjg3NTUwMGE0Y2RkMmZmMTlmZjg3MThlZjcyMGUxZjdiMTQ5YTE0NGI2YmIxZDdkMjQxNmJmZTM4NyJ9"
+        },
+        {
+          "resource": "repo://doku/plan.md#L1-L2",
+          "version": "repo-lines-v1:sha256:6f6030b633ff65b6173c122eba94679f2abe4976d04da2350de481cf98b128e1:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI4NTE4ZTJlZjlmYzFjODhhOTc1MDI5NGJmOWYyMjg0ZjVmYmYxZTViNDlmNDI3ZmU5OTkxOWU1YzkzYjFlZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmYwYWVmNGIzMGMyNTRmYjQ3MDY1MzdkZjY1ODU5YzVkODZkMDE1NjJhMWIyMDNkNGYzMzcwY2UyNGYxMzg4ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://openspec/config.yaml#L1-L3",
+          "version": "repo-lines-v1:sha256:2fedcd596a23e964252c123c1c5cf3d93d3a9e2b505c84f23640c2739eaeda7d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODViNTNkZDI0ZmJlN2QxOWM4YjBmMGRkY2NmNWU4MjYwMGM1YzM3MmM3NmI1N2EyYTg5ZGMzNGRmYjBmYzViOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWZlMjA3YjgzZGMxZmY0OTg4MmFhYTU4MDE4MWM3OWYyODk1NWMyYTlmMDQ1M2UxYzk3Y2M0M2I3N2ZmOGY5MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzA4MjRhOTI4MzY3ZWJmYjFiMjNhMTg1NmExYmQzZWIzYjc4MmY2M2JkZWM0NzgzMGNlZjdlYWZkZWU0YTg0ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5138393337ff4ed192eec06d8e051f8d",
+      "statement": "Das Verzeichnis doku ist als Projektüberblick gedacht und verweist für die Detaildokumentation auf OpenWiki.",
+      "evidence": [
+        {
+          "resource": "repo://doku/README.md#L1-L3",
+          "version": "repo-lines-v1:sha256:2f947742bf76dc834a2ec984578f1b952c68edfa72a88c7e9ca2edf8f48a3bc8:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYzOTY1YzA3OTQ3NjZjODk1MjE5MGMyMjE1ZmFjYzFiYTA1MWJkNWUyNWFmMjBkMTFkZDM5ODgwNTBmYmZkMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTI0NzZiNTk3ZGViY2NlMjY1OTNlZDRhMTA1N2NlOWQyOGY3ZTUxZmM1MzkwOTJmNWI0YWU2OTY2M2NhNjU0MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-11-30T09:32:36.710Z"
+  }
+}

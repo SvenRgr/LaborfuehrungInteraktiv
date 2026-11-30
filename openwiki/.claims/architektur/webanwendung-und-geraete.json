@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4b9dc4c55b01675f3d2cc73c9455b2b2ef2086d6b620e08e5ef0e9fd81ec77b6",
+  "claims": [
+    {
+      "id": "claim_6fa7c10aeee1494c8c9e89bfb11a332c",
+      "statement": "Die bevorzugte Referenzarchitektur verteilt Nutzerführung und Visualisierung an eine React-PWA und kapselt Datenhaltung, Geräteanbindung und Freigabeprüfungen im FastAPI-Backend.",
+      "evidence": [
+        {
+          "resource": "repo://Architekturoptionen.md#L89-L95",
+          "version": "repo-lines-v1:sha256:fa397ff448cdc94572abb9dfe9e5929d64089bb9351928b94e9b2a5a4699b97a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDYxM2E0NmU0OTFlYzk3NmFmMjRmYjE4ODYwNjMwNzE5YjM1ZTllZGZkYzA1MGM2MGZlMmU1OTRkZDczZjBhYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg1Mjg2ZWQ2YmE2YjFkNjFjNWUxYWY1MjkyY2I3NGQyMWUyY2UzNTY5Yjk3NzZkY2JhZTZhMGJhNzBlNmM2YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSJ9"
+        },
+        {
+          "resource": "repo://Architekturoptionen.md#L9-L11",
+          "version": "repo-lines-v1:sha256:88a9ad77288c42cecdd68344a0b594761e6294318ce5ee532e5186f1cda4bed5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTVkZTA1MmJkOTcxYzEyNmI0MThmZjE0ODg5YTYxNTcwYTQzYzI1MmFiM2MyYWRjOWIzZjNmOGRmOWIxYTQzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGE5OTdiYjVlZTE2ZTY4YzFiOGQ5NWRkMDRhNWQxYTcyNmMxMDJjYzIzOWRjZTc1YzM0Mzk1YjEwOWFlYmI4YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWNiODcwNTZlNzc4ZDBkMGZmNDI2NTYzMTNkNjNlNzljZTBlZDA1NTQyMDg3MTYwNjUxNTY2ZDIwMzcxOTdkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5d7f6b8bc5c149f5b1fed15ba7e1f16f",
+      "statement": "Für Stationsdaten, Quizantworten und redaktionelle Inhalte sieht die Architekturskizze kurzlebige Anfragen vor, während Live-Telemetrie per WebSocket an Smartphones und einen Labormonitor geliefert werden soll.",
+      "evidence": [
+        {
+          "resource": "repo://Architekturoptionen.md#L99-L112",
+          "version": "repo-lines-v1:sha256:c5ab17acebd970bd7cceed6ee2f0f8b4cf1bc41259dd9167747781fce901fd60:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwN2UxOTU0M2EzMjM0NmIzZGMyZjJhMGUzY2I2YzBiYzkzZjdlZWQ1Y2YzYjQ4NzQ5ZDIzYTljMWQ1ZTFkZjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwN2RmZGM2ODNlNWFmMTdhOTEzYjRlYjRmNmUxN2Y5MTkxOTI5Nzk1YjJmNWU5NzljNmY1MTcwY2Q3MWE2MDgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNzQ1M2IzMjIzYjkxOTEzMzUzZWU2ZjYxYzhiZTEzNTI3MmNhNmZhMWQxYTM2MTZjMGQwNTc2Njc1NDZhN2QifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8ed5d0598e554759b1fb6c6cd5507888",
+      "statement": "Die Architekturbetrachtung schlägt MQTT oder eine Hardware-Abstraktionsschicht im Backend und asynchrones I/O für länger wartende Gerätekommunikation vor.",
+      "evidence": [
+        {
+          "resource": "repo://Architekturoptionen.md#L109-L114",
+          "version": "repo-lines-v1:sha256:3a6c3d9657b3c96b29011d1c521d7b693ce1f34f7a1ae1c92cc175b11f2253f4:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTgzMjFmMTE5NzY1N2RjZWFlN2M5NTE5NmE4MTQ5ODZmN2RhYTM1N2QxM2UyZTk4MTU4MWM2MWRmNjkzNmQ3OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODA0Yzg0ZDBjMTBmZmVlOTdiYWMzODczZDUzNjk2MzkwNzVmZGE1YWRjZGQxYTg1Nzk1ZmM0Yzc3YTY4NGQ4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDQxZDg5MWUyYjg2YWQ1YmIzZDgyZGJjZTc5Y2RlODQzNjU5OTRlOGI0YTEzMjg4MDE4YmQxZmM4OThlZDVkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiJ9"
+        },
+        {
+          "resource": "repo://Architekturoptionen.md#L91-L95",
+          "version": "repo-lines-v1:sha256:6d34cebdb45f2652f98b9fb222ff350ec57f4ae9ad107733bc4725bb920c4456:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2JkNDA5OTRmZDk2MGIyMjNlNGNiMzFhNzQ0ZWQyZDFmMGVlODUwOWU2ZDY1YTZhYjUxYmJlYTE0ODgzOGQwNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg1Mjg2ZWQ2YmE2YjFkNjFjNWUxYWY1MjkyY2I3NGQyMWUyY2UzNTY5Yjk3NzZkY2JhZTZhMGJhNzBlNmM2YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzc2NTk3MDI0MWI4NmJlMDFhMzVkOGU2ZThmN2RjMjJhNmFiNzY5ZGZlZDJlYTkwN2I1NWRhNjdkZmMzNjBhNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSJ9"
+        },
+        {
+          "resource": "repo://KonzepteMuseen.md#L56-L57",
+          "version": "repo-lines-v1:sha256:0b298fe7fdf678c5cbef64888755b8c7f56ca012d5b03db5fc2b709bbece0600:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2NTRiOGZjM2YwZjM3MDI0MDA5YmU4M2M3ZmQ1OGZjM2JkMWI2YTE5YTk3NjNmODBmYjcxNGQ4MzI3ODQ4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTY4NDdlNDMzNTBlYWU2NDhiYWYyOTFkZjUzMTg5NWQyZDExNjBiMDhmMjg4MWYyYmQ5NGEzYzkxYzNmYzJlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWM5Y2UwZmQ1MzYzMmNmM2ViZTYzNGFkMGI0ZDg1NDg3ZjVhMmI0NWY1ZDc4M2QyYmRiMmZjMDM2YjY2MjE0YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8f0203eb3666422eb0984b985b2cdefb",
+      "statement": "Das vorgeschlagene Safety-Gate sperrt ausgewählte Geräte standardmäßig und lässt das Backend nach einem bestandenen Quiz eine Freigabe senden.",
+      "evidence": [
+        {
+          "resource": "repo://KonzepteMuseen.md#L32-L36",
+          "version": "repo-lines-v1:sha256:459efd0d1eaa6cac30c695c4cb2af0c2bdc3a9f52e8348d48df2e11a8134105e:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODFmMzYzN2NjNDdkNzYyZjY1M2M0YWZmMDU1MzIxNThlZTcxN2I0YmIzZGYxMDhhMGQ5ZDk0M2VmNDViMDg0ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI2MWFmZDEwNTRlMDI1MTlkNzMxOTRhN2M1NTFhZWFlOWE3MDQwNzg3MDg0NjZlYjQzNDFlZjU1Njc5NTlhOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDc4NDYyZTZkOTM4NTA4Y2NlNGIzZTEwMGRhN2U0OGU5MzcwNmM1YTI2MjJlNDBiMTI4NjlkMWM1NThlNThkYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQyMDJmZjkwNTM3YTk3OGVmMzkwYTY1YzA0ZmRkYzYwNWVlNzlmZDZiNjJkZGIzZjc4NTZkMWUxMTRiMjM0OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9df6b7f00dfd4dfb9da5eeb406a1ed27",
+      "statement": "Für sensible Exponate im IT-Sicherheitslabor ist persönliche Aufsicht laut Gesprächsnotiz eine Voraussetzung.",
+      "evidence": [
+        {
+          "resource": "repo://Gespraeche/IT-Sicherheits_Labor_Koetter.md#L3-L8",
+          "version": "repo-lines-v1:sha256:771d8d3fc1114f850aebc81bbc18fd590bc977734e62f0cea869218407e6c7c7:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmYyNTg3ZGE2MTgxY2M1NDZkNDE5YmI2MDNjYmMwNzBlMzg2MDM3YTcxYzQ3MWEwZDBjODc1NTk5NmJlZjUzOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWVkY2EzZDBlMDFjZWEyYTRlNTA2Y2VjMTM0M2U2ZGM2OGJlN2JlM2QxMmVjOGNjNTg5ZTBiZWUxNTk2MzEyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzU4M2M3ZGJjZWY3N2FhMDFjYmI4OGFjOTQ1ZmIwNjIwYWY1NDk3MzgzOWU5NDcwYzM1MzZlODZlNGJjOGY5ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2E4N2NhMzFhOWFlZmJiNTk2ZTIwZmI2YjQ4ZWFlNjQ5MDBmZjA0MjhmMzc3MmRlZGI2OTQ5NjJlODhiZjIzZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2ad9dd5c542543c99721901949fb9b21",
+      "statement": "Die Architekturabwägung begründet ihre Präferenz mit QR-Zugang im Browser, gekapselter Hardware-Anbindung und flexiblen Oberflächen für interaktive Aufgaben und Live-Daten.",
+      "evidence": [
+        {
+          "resource": "repo://Architekturoptionen.md#L76-L95",
+          "version": "repo-lines-v1:sha256:a69992e77112d8f02332e6209a2bdbe8d2e7a80be3c85c4b5aea8ff846775e08:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFlZmZmNGEzMGQxYTZhYTNjNmM2YWQ2OTkzYjUzNTA1MmYzYmY3MzZiNjdhOTBhZmU3MzhlMjIyZTkxYjkwNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4NTI4NmVkNmJhNmIxZDYxYzVlMWFmNTI5MmNiNzRkMjFlMmNlMzU2OWI5Nzc2ZGNiYWU2YTBiYTcwZTZjNmMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4ea61100d4ee4296bd07e87cbdbc4f32",
+      "statement": "Die Architekturunterlagen legen die Technologieaufteilung fest, lassen konkrete API-Verträge, Datenbankschema und Betriebsumgebung jedoch offen.",
+      "evidence": [
+        {
+          "resource": "repo://Architekturoptionen.md#L89-L114",
+          "version": "repo-lines-v1:sha256:baf0009d35ce94732120d2e0d9908abd312cbc26fe14853643fe9b6143e95360:eyJzZWxlY3RlZExpbmVDb3VudCI6MjYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2MTNhNDZlNDkxZWM5NzZhZjI0ZmIxODg2MDYzMDcxOWIzNWU5ZWRmZGMwNTBjNjBmZTJlNTk0ZGQ3M2YwYWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjgwNGM4NGQwYzEwZmZlZTk3YmFjMzg3M2Q1MzY5NjM5MDc1ZmRhNWFkY2RkMWE4NTc5NWZjNGM3N2E2ODRkODAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIifQ"
+        },
+        {
+          "resource": "repo://doku/architektur.md#L1-L2",
+          "version": "repo-lines-v1:sha256:bb80862ee22c921b0d7150f3b614680cbcc2cbdba861b38be14ad9a8306e35ff:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzMwZDA3ZDFiYWZlZGY0ODYzODFjYWE0Njc3NjNkOWY5ZWZiM2U3YmUyZTMzNjFhYTMxOGVmNzg1NzAyNGEyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjE3ZDBlNDgwZTBjMjIxYzc0Yjk2MTM0MmYzNGIzMTYxZTcyYTAxZTc3NmQ4OTM4YzQ0M2YzODk1YmY4YzMyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-11-30T09:32:36.710Z"
+  }
+}

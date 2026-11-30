@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/ablaeufe/stationen-und-inhaltspflege.md": {
+      "pageVersion": "sha256:d07ce7e363be711c98b9d3fb0802cd8b718e6e7864fddd7615cfae6ba9d08d55",
+      "completedBy": "codex",
+      "completedRunId": "5ce623b8-ae14-47c1-8f52-3c48f609c8ce",
+      "gitHead": "409af08aa2762fa198cfd12220bf90df82f572ea",
+      "sourceFingerprint": "sha256:9d67b3d816c7f401e1f27fd0cfead7ddb371c7dd94df684867efe533169ac485"
+    },
+    "/openwiki/architektur/webanwendung-und-geraete.md": {
+      "gitHead": "409af08aa2762fa198cfd12220bf90df82f572ea",
+      "sourceFingerprint": "sha256:9d67b3d816c7f401e1f27fd0cfead7ddb371c7dd94df684867efe533169ac485",
+      "pageVersion": "sha256:4b9dc4c55b01675f3d2cc73c9455b2b2ef2086d6b620e08e5ef0e9fd81ec77b6",
+      "completedBy": "codex",
+      "completedRunId": "a5c965de-c551-4660-9860-51d16e28ed36"
+    },
+    "/openwiki/projekt/anforderungen-und-evaluation.md": {
+      "gitHead": "409af08aa2762fa198cfd12220bf90df82f572ea",
+      "sourceFingerprint": "sha256:9d67b3d816c7f401e1f27fd0cfead7ddb371c7dd94df684867efe533169ac485",
+      "pageVersion": "sha256:3265dc80b7f3f414a4eb060c0a2fa5a2035ef26a64ac0af85523ed61cc2ca267",
+      "completedBy": "codex",
+      "completedRunId": "a5c965de-c551-4660-9860-51d16e28ed36"
+    },
+    "/openwiki/quickstart.md": {
+      "gitHead": "409af08aa2762fa198cfd12220bf90df82f572ea",
+      "sourceFingerprint": "sha256:9d67b3d816c7f401e1f27fd0cfead7ddb371c7dd94df684867efe533169ac485",
+      "pageVersion": "sha256:bdbdec542ac2e8141401050fcc1c385d9a4737391cf248e3a39365ed57bd59ad",
+      "completedBy": "codex",
+      "completedRunId": "a5c965de-c551-4660-9860-51d16e28ed36"
+    }
+  }
+}
