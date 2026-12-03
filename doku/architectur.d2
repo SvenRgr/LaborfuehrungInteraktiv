@@ -1,0 +1,42 @@
+direction: down
+
+erstellende: Erstellende
+besuchende: "Besuchende\nOhne Konto"
+
+guide: Django-Webanwendung {
+  admin: "Redaktions-Views\nEntwürfe und Freigabe" {
+    style.fill: "#EDF3FD"
+  }
+  visitor: "Öffentliche Views\nVeröffentlichte Inhalte" {
+    style.fill: "#E8F7F1"
+  }
+  station: Django-Stationsvorlage {
+    grid-columns: 1
+    kopf: Stationstitel und Raum
+    module: Modulstapel (Beispiel) {
+      grid-columns: 1
+      text: Rich-Text
+      audio: Audio
+      video: Video
+      code: Code-Modul
+    }
+  }
+  admin -> station: "Entwurf · Bearbeiten oder Vorschau"
+  visitor -> station: Veröffentlichte Fassung
+}
+
+speicher: "Datenhaltung" {
+  daten: "PostgreSQL\nKonten, Räume, Stationen" {
+    shape: cylinder
+  }
+  medien: "S3-Medienspeicher\nPrivat"
+}
+
+geraet: "Geräte-API\nOptional"
+
+erstellende -> guide.admin: Anmeldung
+besuchende -> guide.visitor: QR-Code oder Link
+guide -> speicher
+guide -> geraet: Freigegebene Operationen {
+  style.stroke-dash: 4
+}
