@@ -1,0 +1,16 @@
+{% extends "stations/base.html" %}
+
+{% block title %}{{ station.title }}{% endblock %}
+
+{% block content %}
+    <nav><a href="{% url 'stations:list' %}">Stationsübersicht</a></nav>
+    <header>
+        <h1>{{ station.title }}</h1>
+        <p>{{ station.lab.name }}</p>
+    </header>
+    <div class="station-content">
+        {% for module in modules %}
+            <div>{{ module }}</div>
+        {% endfor %}
+    </div>
+{% endblock %}

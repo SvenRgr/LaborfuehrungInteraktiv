@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Stationen{% endblock %}</title>
+    <style>
+        body {
+            max-width: 42rem;
+            margin: 0 auto;
+            padding: 1.25rem;
+            font: 1rem/1.6 system-ui, sans-serif;
+            overflow-wrap: anywhere;
+        }
+        h1, h2, h3, h4, h5, h6 { line-height: 1.2; }
+        li + li { margin-top: 0.4rem; }
+        .station-content { margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

@@ -97,7 +97,7 @@ Als erstellende Person möchte ich selbst ein Konto anlegen und mich damit im Ad
 **Muss · F-06, N-04**
 
 - Eine Person kann selbst ein Konto anlegen, sich damit anmelden, den Admin-Modus öffnen und sich abmelden.
-- Im Admin-Modus sieht die angemeldete Person nur die eigenen Räume, Stationen und Entwürfe. Der Server weist direkte Verwaltungs- und Änderungsaufrufe ohne Anmeldung oder für Inhalte eines anderen Kontos ab.
+- Im Admin-Modus sieht die angemeldete Person nur die eigenen Räume, Stationen und Inhalte. Der Server weist direkte Verwaltungs- und Änderungsaufrufe ohne Anmeldung oder für Inhalte eines anderen Kontos ab.
 - In einer frischen Sitzung kann eine Person freigeschaltete Stationen im Visitor-Modus ohne Konto nutzen. Zugangsdaten für den Betrieb sind in ausgelieferten Seiten und öffentlichen Antworten nicht enthalten.
 
 ### US-09 Räume und Stationen anlegen
@@ -108,7 +108,7 @@ Als erstellende Person möchte ich meine Räume und Stationen selbst anlegen und
 
 - Im Admin-Modus lässt sich ohne Code ein eigener Raum anlegen und ihm eine eigene Station mit Titel und optionaler Lageangabe zuordnen. Ein zweites Konto kann die Station weder bearbeiten noch einem eigenen Raum zuordnen.
 - Unvollständige Pflichtangaben werden vor dem Speichern oder Veröffentlichen am betreffenden Feld angezeigt.
-- Eine veröffentlichte Station ist nach Freigabe einer Umbenennung weiterhin über die bisherige Adresse erreichbar und zeigt den neuen Titel.
+- Eine freigeschaltete Station ist nach dem Speichern einer Umbenennung weiterhin über die bisherige Adresse erreichbar und zeigt den neuen Titel.
 
 ### US-10 Inhalte bearbeiten und in der Vorschau prüfen
 
@@ -117,7 +117,7 @@ Als Laborverantwortliche oder Laborverantwortlicher möchte ich Texte und Medien
 **Muss · F-04, F-08, F-09, N-08**
 
 - Texte und Links lassen sich über die Bedienoberfläche ohne Code bearbeiten. Bilder, Audio, Video und Dokumente lassen sich dort hinzufügen, austauschen und entfernen.
-- Die Vorschau zeigt den gespeicherten Entwurf mit den zugeordneten Medien. Währenddessen zeigt der öffentliche Link weiterhin die zuletzt veröffentlichte Fassung.
+- Die Vorschau zeigt die gespeicherten Stationsinhalte mit den zugeordneten Medien. Bei einer freigeschalteten Station zeigt der öffentliche Link direkt nach dem Speichern dieselben Inhalte.
 - Ein Upload mit einem nicht unterstützten Dateityp oder ein fehlgeschlagener Upload erzeugt eine verständliche Rückmeldung. Zuvor gespeicherte Inhalte bleiben verfügbar.
 
 ### US-11 Stationen freischalten und deaktivieren
@@ -126,7 +126,7 @@ Als erstellende Person möchte ich meine Stationen im Admin-Modus einzeln freisc
 
 **Muss · F-03, F-05, F-06, F-09, N-04**
 
-- Nach der Freischaltung erscheint die Station im Visitor-Modus in den Übersichten und lässt sich mit ihren Inhalten öffnen. Veröffentlichte Änderungen erscheinen auf der Stationsseite.
+- Nach der Freischaltung erscheint die Station im Visitor-Modus in den Übersichten und lässt sich mit ihren gespeicherten Inhalten öffnen. Gespeicherte Änderungen sind direkt auf der Stationsseite sichtbar.
 - Nach der Deaktivierung verschwindet die Station aus den Übersichten. Der bisherige Link oder QR-Code führt zu einem Hinweis. Direkte Aufrufe der Stationsinhalte wie Anleitungen und gespeicherter Medien werden im Visitor-Modus abgewiesen.
 - Im Admin-Modus lässt sich die deaktivierte Station weiter pflegen und unter derselben Adresse erneut freischalten. Andere Stationen im selben Raum behalten ihren jeweiligen Status.
 
@@ -221,7 +221,7 @@ Als erstellende Person mit Programmierkenntnissen möchte ich eigenen Code im Ad
 **Soll · F-05, F-06, F-09, F-19**
 
 - In einer eigenen Station lässt sich Code als zusätzlicher Inhalt einfügen, speichern, bearbeiten und entfernen. Ein eingefügtes Caesar-Chiffre-Rad lässt sich in der Stationsvorschau bedienen.
-- Änderungen am Code erscheinen zunächst in der Vorschau. Nach der Veröffentlichung ist die veröffentlichte Interaktion im Visitor-Modus ohne Konto nutzbar. Wird ihre Entfernung veröffentlicht oder die Station deaktiviert, ist die Interaktion dort nicht mehr zugänglich.
+- Die Vorschau zeigt den gespeicherten Code. Bei einer freigeschalteten Station sind gespeicherte Änderungen direkt im Visitor-Modus wirksam. Nach dem Speichern einer Entfernung oder dem Deaktivieren der Station ist die Interaktion dort nicht mehr zugänglich.
 - In Vorschau und Visitor-Modus läuft eingefügter Code isoliert vom Guide. Er kann weder auf die Sitzung zugreifen noch die Verwaltungsfunktionen des Guides aufrufen. Wenn der Code einen Fehler verursacht, bleiben Navigation und übrige Stationsinhalte bedienbar.
 
 ## Phase 5 · Geräte und räumliche Inhalte erproben

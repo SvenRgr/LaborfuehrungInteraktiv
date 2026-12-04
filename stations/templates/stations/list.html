@@ -1,0 +1,14 @@
+{% extends "stations/base.html" %}
+
+{% block content %}
+    <h1>Stationen</h1>
+    {% if stations %}
+        <ul>
+            {% for station in stations %}
+                <li><a href="{% url 'stations:detail' station.pk %}">{{ station.title }}</a></li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Derzeit sind keine Stationen freigeschaltet.</p>
+    {% endif %}
+{% endblock %}

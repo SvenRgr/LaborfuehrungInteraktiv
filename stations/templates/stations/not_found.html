@@ -1,0 +1,8 @@
+{% extends "stations/base.html" %}
+
+{% block title %}Station nicht gefunden{% endblock %}
+
+{% block content %}
+    <h1>Station nicht gefunden</h1>
+    <p><a href="{% url 'stations:list' %}">Zur Stationsübersicht</a></p>
+{% endblock %}

@@ -4,12 +4,16 @@ erstellende: Erstellende
 besuchende: "Besuchende\nOhne Konto"
 
 guide: Django-Webanwendung {
-  admin: "Redaktions-Views\nEntwürfe und Freigabe" {
+  admin: "Redaktions-Views\nDjango-Konto und Sitzung" {
     style.fill: "#EDF3FD"
   }
-  visitor: "Öffentliche Views\nVeröffentlichte Inhalte" {
+  qr: "QR-Code-Download\nStabile öffentliche URL für Raum/ Station" {
+    style.fill: "#EDF3FD"
+  }
+  visitor: "Öffentliche Views\nÜbersicht → Raum → Station" {
     style.fill: "#E8F7F1"
   }
+  medienabruf: "Medienauslieferung durch Django\nMedienreferenz der Station prüfen\nRedaktion: Kontozuordnung\nÖffentlich: Stationsfreigabe"
   station: Django-Stationsvorlage {
     grid-columns: 1
     kopf: Stationstitel und Raum
@@ -21,22 +25,23 @@ guide: Django-Webanwendung {
       code: Code-Modul
     }
   }
-  admin -> station: "Entwurf · Bearbeiten oder Vorschau"
-  visitor -> station: Veröffentlichte Fassung
+  admin -> qr: "Druckbaren QR-Code erzeugen"
+  admin -> station: "Inhalte bearbeiten und in Vorschau ansehen"
+  visitor -> station: Gespeicherte Inhalte freigeschalteter Stationen
 }
 
-speicher: "Datenhaltung" {
-  daten: "PostgreSQL\nKonten, Räume, Stationen" {
-    shape: cylinder
-  }
-  medien: "S3-Medienspeicher\nPrivat"
+daten: "PostgreSQL\nKonten, Räume und Stationen mit stabilen IDs\nStationsmodule, Stationsfreigabe und Medienmetadaten" {
+  shape: cylinder
 }
+medien: "S3-Medienspeicher\nPrivat"
 
 geraet: "Geräte-API\nOptional"
 
-erstellende -> guide.admin: Anmeldung
-besuchende -> guide.visitor: QR-Code oder Link
-guide -> speicher
+erstellende -> guide.admin: Selbstregistrierung und Anmeldung
+besuchende -> guide.visitor: QR-Code, Direktlink oder Übersicht
+guide -> daten: Inhalte speichern, Station freischalten oder deaktivieren
+guide.station -> guide.medienabruf: Geschützte Medien-URLs
+guide.medienabruf -> medien: Datei nach erfolgreicher Prüfung abrufen
 guide -> geraet: Freigegebene Operationen {
   style.stroke-dash: 4
 }

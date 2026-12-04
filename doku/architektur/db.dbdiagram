@@ -10,14 +10,38 @@
       {
         "name": "Labs",
         "schemaName": "public",
-        "x": 33,
-        "y": 16
+        "x": 424,
+        "y": 336
       },
       {
         "name": "Stations",
         "schemaName": "public",
-        "x": 12,
-        "y": 190
+        "x": 48,
+        "y": 88
+      },
+      {
+        "name": "User",
+        "schemaName": "public",
+        "x": 168,
+        "y": 448
+      },
+      {
+        "name": "StationContent",
+        "schemaName": "public",
+        "x": 640,
+        "y": 488
+      },
+      {
+        "name": "StationVersion",
+        "schemaName": "public",
+        "x": 416,
+        "y": 48
+      },
+      {
+        "name": "MediaAsset",
+        "schemaName": "public",
+        "x": 296,
+        "y": 712
       }
     ],
     "tableGroupCollapseStates": [],
@@ -34,6 +58,115 @@
           "lab_id"
         ],
         "secondTableName": "Stations",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "User",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "owner_id"
+        ],
+        "secondTableName": "Labs",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "Stations",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "station_id"
+        ],
+        "secondTableName": "StationVersion",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id",
+          "draft_version_id"
+        ],
+        "firstTableName": "Stations",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "station_id",
+          "id"
+        ],
+        "secondTableName": "StationVersion",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id",
+          "published_version_id"
+        ],
+        "firstTableName": "Stations",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "station_id",
+          "id"
+        ],
+        "secondTableName": "StationVersion",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "StationVersion",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "station_version_id"
+        ],
+        "secondTableName": "StationContent",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "MediaAsset",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "media_id"
+        ],
+        "secondTableName": "StationContent",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "Stations",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "station_id"
+        ],
+        "secondTableName": "StationContent",
         "secondSchemaName": "public",
         "secondRelation": "*",
         "checkPoints": []

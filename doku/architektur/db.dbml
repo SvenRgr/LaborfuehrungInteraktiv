@@ -1,11 +1,59 @@
+Enum StationContentType {
+  rich_text [note: 'Formatierter Text']
+  image [note: 'Bilddatei mit Alternativtext']
+  audio [note: 'Audiodatei mit Titel']
+  video [note: 'Videodatei mit Titel']
+  document [note: 'Dokumentdatei mit Anzeigetext']
+  link [note: 'Zieladresse mit Anzeigetext']
+  code [note: 'Eigene Interaktion im isolierten Browser-Frame']
+}
+
 Table Labs {
-  id int [pk, increment]
-  name varchar
+  id int [pk, increment, note: 'Stabile ID für die öffentliche Raum-URL']
+  name varchar [not null]
   location varchar
+  owner_id int [not null, ref: > User.id]
 }
 
 Table Stations {
+  id int [pk, increment, note: 'Stabile ID für die öffentliche Stations-URL']
+  lab_id int [not null, ref: > Labs.id]
+  title varchar [not null]
+  is_published boolean [not null, default: false]
+}
+
+Table User {
   id int [pk, increment]
-  name varchar
-  lab_id int [ref: > Labs.id]
+  username varchar [not null, unique]
+  email varchar
+  password varchar [not null, note: 'Von Django verwalteter Passwort-Hash']
+}
+
+Table StationContent {
+  id int [pk, increment]
+  station_id int [not null, ref: > Stations.id]
+  position int [not null]
+  type StationContentType [not null]
+  content jsonb [not null, note: 'JSON-Objekt mit typabhängigen Feldern. Die Felddefinition steht in architektur.md unter Module bearbeiten. Django validiert die Felder.']
+  media_id int [ref: > MediaAsset.id]
+
+  indexes {
+    (station_id, position) [unique]
+  }
+
+  checks {
+    `position >= 0` [name: 'station_content_position_nonnegative']
+    `jsonb_typeof(content) = 'object'` [name: 'station_content_is_object']
+    `(type in ('image', 'audio', 'video', 'document')) = (media_id is not null)` [name: 'station_content_media_matches_type']
+  }
+}
+
+Table MediaAsset {
+  id int [pk, increment]
+  storage_key varchar [not null, unique]
+  original_filename varchar [not null]
+  content_type varchar [not null]
+  byte_size bigint [not null]
+
+  Note: 'Die Datei liegt im privaten S3-Speicher. Ein Dateiaustausch legt einen neuen Datensatz mit eigenem Objektschlüssel an.'
 }
