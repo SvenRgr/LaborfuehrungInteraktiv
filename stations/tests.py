@@ -1,7 +1,7 @@
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
 from django.db import IntegrityError, transaction
-from django.test import SimpleTestCase, TestCase
+from django.test import Client, SimpleTestCase, TestCase
 from django.urls import reverse
 
 from .models import Lab, MediaAsset, Station, StationContent, StationContentType
@@ -166,6 +166,175 @@ class PublicStationTests(TestCase):
         for fragment in ("onclick", "javascript:", 'href="/intern/"', "<script", "script_marker"):
             self.assertNotContains(response, fragment)
         self.assertEqual(StationContent.objects.get(pk=module.pk).content, module.content)
+
+
+class StationEditorTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        users = get_user_model().objects
+        cls.password = "passwort-fuer-redaktionstest"
+        cls.owner = users.create_user(username="redaktion", password=cls.password)
+        cls.other = users.create_user(username="fremdes-konto")
+        lab = Lab.objects.create(owner=cls.owner, name="Testlabor")
+        cls.station = Station.objects.create(
+            lab=lab, title="Greifarm", is_published=True
+        )
+        cls.later_module = StationContent.objects.create(
+            station=cls.station,
+            position=2,
+            type=StationContentType.RICH_TEXT,
+            content={"html": "<p>Zweiter Abschnitt</p>"},
+        )
+        cls.module = StationContent.objects.create(
+            station=cls.station,
+            position=1,
+            type=StationContentType.RICH_TEXT,
+            content={"html": "<p>Erster Abschnitt</p>"},
+        )
+        cls.link_module = StationContent.objects.create(
+            station=cls.station,
+            position=3,
+            type=StationContentType.LINK,
+            content={"label": "Externe Quelle", "url": "https://example.org"},
+        )
+        cls.edit_url = reverse("stations:edit_station", args=[cls.station.pk])
+        cls.detail_url = reverse("stations:detail", args=[cls.station.pk])
+
+    def test_owner_can_log_in_edit_and_see_saved_content(self):
+        login = self.client.get(self.edit_url, follow=True)
+        login_url = reverse("stations:login")
+        self.assertRedirects(login, f"{login_url}?next={self.edit_url}")
+        self.assertContains(login, f'name="next" value="{self.edit_url}"')
+        self.assertNotContains(self.client.get(self.detail_url), self.edit_url)
+
+        editor = self.client.post(
+            login_url,
+            {"username": self.owner.username, "password": self.password, "next": self.edit_url},
+            follow=True,
+        )
+        self.assertRedirects(editor, self.edit_url)
+        self.assertEqual(
+            [(module.pk, form["html"].value()) for module, form in editor.context["module_forms"]],
+            [
+                (self.module.pk, self.module.content["html"]),
+                (self.later_module.pk, self.later_module.content["html"]),
+            ],
+        )
+        self.assertContains(editor, "Modul speichern", count=2)
+        for module in (self.module, self.later_module):
+            self.assertContains(editor, f'for="module-{module.pk}-html"')
+            self.assertContains(editor, f'name="module_id" value="{module.pk}"')
+        self.assertContains(self.client.get(self.detail_url), f'href="{self.edit_url}"')
+
+        updated_html = "<h2>Neuer Inhalt</h2>"
+        response = self.client.post(
+            self.edit_url, {"module_id": self.later_module.pk, "html": updated_html}, follow=True
+        )
+        self.assertRedirects(response, self.edit_url)
+        self.assertContains(response, "Der Inhalt wurde gespeichert.")
+        forms = dict(response.context["module_forms"])
+        self.assertEqual(forms[self.later_module]["html"].value(), updated_html)
+        self.module.refresh_from_db()
+        self.later_module.refresh_from_db()
+        self.assertEqual(self.module.content, {"html": "<p>Erster Abschnitt</p>"})
+        self.assertEqual(self.later_module.content, {"html": updated_html})
+        self.assertContains(Client().get(self.detail_url), updated_html, html=True)
+
+    def test_anonymous_and_other_accounts_cannot_save(self):
+        data = {"module_id": self.module.pk, "html": "Änderung"}
+        self.assertEqual(self.client.post(self.edit_url, data).status_code, 302)
+        self.client.force_login(self.other)
+        self.assertNotContains(self.client.get(self.detail_url), self.edit_url)
+        self.assertEqual(self.client.get(self.edit_url).status_code, 404)
+        self.assertEqual(self.client.post(self.edit_url, data).status_code, 404)
+        self.module.refresh_from_db()
+        self.assertEqual(self.module.content, {"html": "<p>Erster Abschnitt</p>"})
+
+    def test_owner_can_edit_a_draft_but_cannot_save_empty_content(self):
+        self.station.is_published = False
+        self.station.save(update_fields=["is_published"])
+        self.client.force_login(self.owner)
+        self.assertEqual(self.client.get(self.detail_url).status_code, 404)
+        self.assertContains(self.client.get(self.edit_url), "Greifarm bearbeiten")
+
+        response = self.client.post(self.edit_url, {"module_id": self.later_module.pk, "html": " "})
+        forms = dict(response.context["module_forms"])
+        self.assertFormError(forms[self.later_module], "html", "Gib einen Inhalt ein.")
+        self.assertFalse(forms[self.module].is_bound)
+        self.module.refresh_from_db()
+        self.later_module.refresh_from_db()
+        self.assertEqual(self.module.content, {"html": "<p>Erster Abschnitt</p>"})
+        self.assertEqual(self.later_module.content, {"html": "<p>Zweiter Abschnitt</p>"})
+
+        self.assertRedirects(
+            self.client.post(
+                self.edit_url, {"module_id": self.module.pk, "html": "<p>Überarbeiteter Entwurf</p>"}
+            ),
+            self.edit_url,
+        )
+        self.assertEqual(self.client.get(self.detail_url).status_code, 404)
+
+    def test_owner_cannot_submit_a_missing_foreign_or_non_rich_text_module(self):
+        another_station = Station.objects.create(lab=self.station.lab, title="Andere Station")
+        foreign_module = StationContent.objects.create(
+            station=another_station,
+            position=1,
+            type=StationContentType.RICH_TEXT,
+            content={"html": "<p>Anderer Stationsinhalt</p>"},
+        )
+        self.client.force_login(self.owner)
+        for target in ({}, {"module_id": foreign_module.pk}, {"module_id": self.link_module.pk}):
+            with self.subTest(target=target):
+                response = self.client.post(self.edit_url, {**target, "html": "<p>Änderung</p>"})
+                self.assertEqual(response.status_code, 404)
+        foreign_module.refresh_from_db()
+        self.link_module.refresh_from_db()
+        self.module.refresh_from_db()
+        self.assertEqual(foreign_module.content, {"html": "<p>Anderer Stationsinhalt</p>"})
+        self.assertEqual(self.link_module.content, {"label": "Externe Quelle", "url": "https://example.org"})
+        self.assertEqual(self.module.content, {"html": "<p>Erster Abschnitt</p>"})
+
+    def test_owner_needs_a_csrf_token_to_save(self):
+        client = Client(enforce_csrf_checks=True)
+        client.force_login(self.owner)
+        self.assertEqual(client.get(self.edit_url).status_code, 200)
+        data = {"module_id": self.module.pk, "html": "<p>Aktualisiert</p>"}
+        self.assertEqual(client.post(self.edit_url, data).status_code, 403)
+        response = client.post(
+            self.edit_url,
+            {**data, "csrfmiddlewaretoken": client.cookies["csrftoken"].value},
+        )
+        self.assertRedirects(response, self.edit_url, fetch_redirect_response=False)
+
+    def test_logout_requires_a_protected_post_and_ends_the_session(self):
+        client = Client(enforce_csrf_checks=True)
+        client.force_login(self.owner)
+        logout_url = reverse("stations:logout")
+        editor = client.get(self.edit_url)
+        self.assertContains(editor, f'<form method="post" action="{logout_url}">')
+        self.assertContains(editor, "Abmelden")
+        self.assertEqual(client.get(logout_url).status_code, 405)
+        self.assertEqual(client.post(logout_url).status_code, 403)
+        self.assertEqual(client.get(self.edit_url).status_code, 200)
+
+        overview = client.post(
+            logout_url,
+            {"csrfmiddlewaretoken": client.cookies["csrftoken"].value},
+            follow=True,
+        )
+        self.assertRedirects(overview, reverse("stations:list"))
+        self.assertContains(overview, "Redaktion anmelden")
+        self.assertNotContains(overview, "Abmelden")
+        login_url = reverse("stations:login")
+        self.assertRedirects(client.get(self.edit_url), f"{login_url}?next={self.edit_url}")
+
+    def test_station_without_rich_text_has_no_editor(self):
+        self.station.modules.all().delete()
+        self.client.force_login(self.owner)
+        self.assertNotContains(self.client.get(self.detail_url), self.edit_url)
+        self.assertContains(
+            self.client.get(self.edit_url), "Zur Stationsübersicht", status_code=404
+        )
 
 
 class WelcomeDemoTests(SimpleTestCase):

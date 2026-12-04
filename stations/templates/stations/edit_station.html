@@ -1,0 +1,26 @@
+{% extends "stations/base.html" %}
+
+{% block title %}{{ station.title }} bearbeiten{% endblock %}
+
+{% block content %}
+    <h1>{{ station.title }} bearbeiten</h1>
+    {% for message in messages %}
+        <p role="status">{{ message }}</p>
+    {% endfor %}
+    {% for module, form in module_forms %}
+        <section aria-labelledby="module-{{ module.pk|stringformat:'d' }}-heading">
+            <h2 id="module-{{ module.pk|stringformat:'d' }}-heading">Textmodul an Position {{ module.position }}</h2>
+            <form method="post">
+                {% csrf_token %}
+                <input type="hidden" name="module_id" value="{{ module.pk|stringformat:'d' }}">
+                {{ form.as_p }}
+                <button type="submit">Modul speichern</button>
+            </form>
+        </section>
+    {% endfor %}
+    {% if station.is_published %}
+        <p><a href="{% url 'stations:detail' station.pk %}">Zur öffentlichen Stationsseite</a></p>
+    {% else %}
+        <p><a href="{% url 'stations:list' %}">Zurück zur Übersicht</a></p>
+    {% endif %}
+{% endblock %}

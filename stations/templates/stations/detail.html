@@ -8,6 +8,9 @@
         <h1>{{ station.title }}</h1>
         <p>{{ station.lab.name }}</p>
     </header>
+    {% if can_edit %}
+        <p><a href="{% url 'stations:edit_station' station.pk %}">Station bearbeiten</a></p>
+    {% endif %}
     <div class="station-content">
         {% for module in modules %}
             <div>{{ module }}</div>

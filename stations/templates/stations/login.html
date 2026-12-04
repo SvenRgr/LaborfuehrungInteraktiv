@@ -1,0 +1,26 @@
+{% extends "stations/base.html" %}
+
+{% block title %}Redaktion anmelden{% endblock %}
+
+{% block account_navigation %}{% endblock %}
+
+{% block content %}
+    <h1>Redaktion anmelden</h1>
+    <form method="post">
+        {% csrf_token %}
+        {% if form.errors %}
+            <p role="alert">Benutzername oder Passwort sind ungültig.</p>
+        {% endif %}
+        <p>
+            <label for="{{ form.username.id_for_label }}">Benutzername</label>
+            {{ form.username }}
+        </p>
+        <p>
+            <label for="{{ form.password.id_for_label }}">Passwort</label>
+            {{ form.password }}
+        </p>
+        <input type="hidden" name="next" value="{{ next }}">
+        <button type="submit">Anmelden</button>
+    </form>
+    <p><a href="{% url 'stations:list' %}">Zurück zur Stationsübersicht</a></p>
+{% endblock %}

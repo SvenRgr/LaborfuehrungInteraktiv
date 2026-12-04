@@ -15,9 +15,26 @@
         h1, h2, h3, h4, h5, h6 { line-height: 1.2; }
         li + li { margin-top: 0.4rem; }
         .station-content { margin-top: 2rem; }
+        textarea {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+        }
     </style>
 </head>
 <body>
+    {% block account_navigation %}
+        <nav aria-label="Redaktion">
+            {% if user.is_authenticated %}
+                <form method="post" action="{% url 'stations:logout' %}">
+                    {% csrf_token %}
+                    <button type="submit">Abmelden</button>
+                </form>
+            {% else %}
+                <a href="{% url 'stations:login' %}">Redaktion anmelden</a>
+            {% endif %}
+        </nav>
+    {% endblock %}
     <main>
         {% block content %}{% endblock %}
     </main>
