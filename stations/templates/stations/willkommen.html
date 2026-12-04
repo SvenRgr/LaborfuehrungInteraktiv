@@ -1,0 +1,15 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Willkommen</title>
+  </head>
+  <body>
+    <h1>{{ eins }}</h1>
+    <p>{{ zwei }}</p>
+    <video controls>
+      <source src="{% static 'stations/video.mp4' %}" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+</body>
+</html>

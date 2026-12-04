@@ -1,0 +1,11 @@
+Table Labs {
+  id int [pk, increment]
+  name varchar
+  location varchar
+}
+
+Table Stations {
+  id int [pk, increment]
+  name varchar
+  lab_id int [ref: > Labs.id]
+}
